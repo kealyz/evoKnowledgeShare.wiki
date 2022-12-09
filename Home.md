@@ -11,3 +11,5 @@ DELTE -> NoContent
 GET -> OK
 
 Ne feledjük a fejlesztői kommenteket ///
+
+Remove-nál try catch (DbUpdateConcurrencyException ex) { throw new DbUpdateConcurrencyException("Példaszöveg",ex,CancellationToken.None) }
